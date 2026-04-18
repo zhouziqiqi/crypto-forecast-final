@@ -1,0 +1,10 @@
+fastapi>=0.110
+uvicorn>=0.27
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+statsmodels>=0.14
+lightgbm>=4.0
+torch>=2.0
+requests>=2.31
+python-multipart>=0.0.9
